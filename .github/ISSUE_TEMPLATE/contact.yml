@@ -1,0 +1,38 @@
+name: Contact Request
+description: Reach out for questions, collaboration, or professional inquiries
+title: "[Contact] "
+labels: ["contact"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reaching out.
+
+        This repository is used as a contact point. Please provide enough detail
+        for me to understand and respond.
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason for Contact
+      description: Why are you reaching out?
+      placeholder: Consulting inquiry, collaboration idea, question, etc.
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Add any relevant context, links, or background.
+      placeholder: Include links, timelines, or specific questions.
+    validations:
+      required: true
+
+  - type: input
+    id: followup
+    attributes:
+      label: Preferred Follow-Up (optional)
+      description: GitHub only, email, etc. (do not post sensitive info)
